@@ -3,7 +3,8 @@
 <summary> login/+page.server.ts </summary>
 <div markdown="1">       
 
-'''
+
+'''javascript
 import { type Actions, fail, redirect } from '@sveltejs/kit';
 import { Logger } from 'tslog';
 import * as api from '../../../lib/api';
