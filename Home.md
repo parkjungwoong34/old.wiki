@@ -61,7 +61,7 @@ export const actions: Actions = {
 <details>
 <summary>routes/search/+page.server.ts</summary>
 
-```
+```javascript
 export const actions: Actions = {
 	search: async ({ request, locals }) => {
 	  console.log('actions post called');
