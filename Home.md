@@ -2,7 +2,12 @@
 
 💻 code
 <details>
-<summary> login/+page.server.ts </summary>    
+<summary>routes/+page.svelte</summary>
+
+</details> 
+
+<details>
+<summary> routes/login/+page.server.ts </summary>    
 
 ```javascript
 import { type Actions, fail, redirect } from '@sveltejs/kit';
@@ -47,7 +52,7 @@ export const actions: Actions = {
 
 
 <details>
-<summary>search/+page.server.ts</summary>
+<summary>routes/search/+page.server.ts</summary>
 
 ```
 export const actions: Actions = {
