@@ -53,8 +53,8 @@ export const actions: Actions = {
 
 ## 📷 View
 <details>
-<surmmary>image</summary>
-![image](https://github.com/parkjungwoong34/old/assets/122510627/e59f1605-867a-4161-ad1f-ec392aeb94b7)
+<summary>image</summary>
+[![image](https://github.com/parkjungwoong34/old/assets/122510627/e59f1605-867a-4161-ad1f-ec392aeb94b7)](https://github.com/parkjungwoong34/old/issues/2#issue-1856039614)
 
 </details>
 
