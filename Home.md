@@ -5,6 +5,7 @@
 💻 code
 <details>
 <summary>routes/+page.svelte</summary>
+![image](https://github.com/parkjungwoong34/old/assets/122510627/017d53d7-1a59-4337-8290-53a7f39d0c45)
 
 </details> 
 
