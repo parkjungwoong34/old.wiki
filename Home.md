@@ -2,8 +2,6 @@
 <details>
 <summary> login/+page.server.ts </summary>    
 
-
-'''
 import { type Actions, fail, redirect } from '@sveltejs/kit';
 import { Logger } from 'tslog';
 import * as api from '../../../lib/api';
@@ -40,7 +38,6 @@ export const actions: Actions = {
 		throw redirect(302, '/home'); // main으로 redirect
 	}
 } satisfies Actions;
-'''
 
 </div>
 </details>
