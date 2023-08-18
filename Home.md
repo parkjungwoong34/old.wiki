@@ -10,7 +10,10 @@ const logger = new Logger({ name: 'login' });
 
 export const load = async ({}) => {
 	logger.debug(`load START`);
-	export const actions: Actions = {
+	logger.debug(`load END`);
+};
+
+export const actions: Actions = {
 	login: async ({ request, locals, cookies }) => {
 		const data = await request.formData();
 		logger.debug(`actions login START`);
@@ -35,9 +38,7 @@ export const load = async ({}) => {
 
 		throw redirect(302, '/home'); // main으로 redirect
 	}
-}logger.debug(`load END`);
-};
-
+}
 
 ```
 
