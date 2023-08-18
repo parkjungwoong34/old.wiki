@@ -1,7 +1,6 @@
 # Frontend (정웅, 가은)
 
-# This is a H1
-✔️ # 로그인 
+# # This is a H1
 
 💻 code
 <details>
