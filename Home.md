@@ -1,10 +1,9 @@
 # Frontend (정웅, 가은)
 <details>
-<summary> login/+page.server.ts </summary>
-<div markdown="1">       
+<summary> login/+page.server.ts </summary>    
 
 
-'''javascript
+'''
 import { type Actions, fail, redirect } from '@sveltejs/kit';
 import { Logger } from 'tslog';
 import * as api from '../../../lib/api';
@@ -47,11 +46,4 @@ export const actions: Actions = {
 </details>
 
 
-# Backend
-  ## 회원가입, 로그인, 로그아웃 (지윤, 문주)
-  ## DB (화랑)
-  ## 이미지 업로드 (문주)
-
-# Engine 
-  ## search (민혁)
 
