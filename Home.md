@@ -11,30 +11,7 @@ Navigation Bar / Main Banner
 <details>
 <summary>routes/+page.svelte</summary>
 
-'''html
-<nav id="header" class="w-full z-30 top-0 text-white fixed bg-white shadow-sm">
-		<div
-			class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-2 lg:py-3"
-		>
-			<div class="pl-4 flex items-center text-black">
-				<FooterBrand href="#" src="/xsearchlogo.png" alt="Xsearch Logo" />
-				<a class="no-underline hover:no-underline font-bold text-2xl lg:text-3xl" href="/">
-					<path d="M13 8V0L8.11 5.87 3 12h4v8L17 8h-4z" />
-					Xsearch
-				</a>
-			</div>
-			<div class="hidden w-full md:block md:w-auto" id="navbar-default">
-				<div class="flex md:order-2">
-					<button
-						type="button"
-						class="text-white bg-black hover:bg-white hover:text-black focus:ring-4 focus:outline-none focus:ring-blue-300 font-large font-bold rounded-lg text-sm px-4 py-2 text-center mr-2 md:mr-5"
-						><a href="/login">Login</a></button
-					>
-				</div>
-			</div>
-		</div>
-	</nav>
-	'''
+<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/%2Bpage.svelte>
 
 </details> 
 
