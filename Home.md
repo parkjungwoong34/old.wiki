@@ -11,7 +11,7 @@ Navigation Bar / Main Banner
 <details>
 <summary>routes/+page.svelte</summary>
 
-'''javascript
+'''html
 <nav id="header" class="w-full z-30 top-0 text-white fixed bg-white shadow-sm">
 		<div
 			class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-2 lg:py-3"
