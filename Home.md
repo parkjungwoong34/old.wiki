@@ -30,7 +30,7 @@ Navigation Bar / Main Banner
 <details>
 <summary>routes/login/+page.svelte</summary>
 
-'''html
+'''javascript
 <Card class="px-6 mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
 		<form use:enhance class="space-y-5" action="?/login" method="POST">
 			<div>
