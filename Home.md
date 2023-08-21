@@ -1,6 +1,6 @@
 # Frontend (정웅, 가은)
 
-# Landingpage 
+# ✔️ Landingpage 
 
 
 💻 code
