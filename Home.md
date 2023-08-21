@@ -1,7 +1,10 @@
 # Frontend (정웅, 가은)
 
-### ✅ Landingpage 
-
+### ✅ 랜딩페이지
+Navigation Bar / Main Banner 
++ "Get started" 버튼 혹은 "Login" 버튼을 클릭 시, '/login' 경로로 이동
++ 
++ 로그인 후 /home 페이지로 리다이렉트, 사용자를 메인 페이지로 이동
 
 💻 code
 
