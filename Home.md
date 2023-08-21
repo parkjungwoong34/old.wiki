@@ -3,10 +3,9 @@
 ### ✅ 랜딩페이지
 Navigation Bar / Main Banner 
 + "Get started" 버튼 혹은 "Login" 버튼을 클릭 시, '/login' 경로로 이동
-+ 
-+
++ 프로젝트에 사용된 기술들에 대해 간략하게 설명하고 있으며, 추가 정보가 필요한 경우, 공식 웹사이트로의 링크를 통해 확인 가능
 
-💻 code
+#### 💻 code
 
 <details>
 <summary>routes/+page.svelte</summary>
@@ -38,7 +37,7 @@ Navigation Bar / Main Banner
 
 </details> 
 
-📸 What it looks like
+#### 📸 What it looks like
 
 <details>
 <summary>Landingpage</summary>
@@ -52,7 +51,7 @@ Navigation Bar / Main Banner
 + 로그인 성공시, 세션(session) 변수에 JWT(액세스 토큰)를 설정, 로그인 사용자를 인증된 상태로 유지
 + 로그인 후 /home 페이지로 리다이렉트, 사용자를 메인 페이지로 이동
 
-💻 code
+#### 💻 code
 <details>
 <summary> routes/login/+page.server.ts </summary>    
 
@@ -98,18 +97,9 @@ export const actions: Actions = {
 </details>
 
 
-## 📷 View
+#### 📷 View
 <details>
 <summary>image</summary>
 ![image](https://github.com/korone00/xsearch/assets/122510627/df600ec2-6c15-4015-b2b0-8de67fe142b2)
 
-
-
 </details>
-
-<details>
-<summary>routes/search/+page.server.ts</summary>
-
-
-</details>
-
