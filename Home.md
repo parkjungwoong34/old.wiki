@@ -11,7 +11,7 @@ Navigation Bar / Main Banner
 <details>
 <summary>routes/+page.svelte</summary>
 
-'''html
+'''javascript
 <nav id="header" class="w-full z-30 top-0 text-white fixed bg-white shadow-sm">
 		<div
 			class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-2 lg:py-3"
@@ -53,14 +53,6 @@ Navigation Bar / Main Banner
 + 로그인 후 /home 페이지로 리다이렉트, 사용자를 메인 페이지로 이동
 
 💻 code
-<details>
-<summary>routes/login/+page.svelte</summary>
-
-'''ja
-	
-'''
-</details> 
-
 <details>
 <summary> routes/login/+page.server.ts </summary>    
 
