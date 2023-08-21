@@ -1,5 +1,22 @@
 # Frontend (정웅, 가은)
 
+✔️Landingpage 
+
+
+💻 code
+
+<details>
+<summary>routes/+page.svelte</summary>
+
+</details> 
+
+📸 What it looks like
+
+<details>
+<summary>Landingpage</summary>
+
+</details> 
+
 # ✔️ 로그인
 
 + api.post()를 사용하여 인증을 위한 POST 요청,auth/login 엔드포인트로 아이디와 패스워드를 보내고, 응답 대기
