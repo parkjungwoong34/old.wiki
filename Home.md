@@ -1,6 +1,6 @@
 # Frontend (정웅, 가은)
 
-###✅ Landingpage 
+### ✅ Landingpage 
 
 
 💻 code
@@ -17,7 +17,7 @@
 
 </details> 
 
-###✅ 로그인
+### ✅ 로그인
 
 + api.post()를 사용하여 인증을 위한 POST 요청,auth/login 엔드포인트로 아이디와 패스워드를 보내고, 응답 대기
 + 로그인 성공시, 세션(session) 변수에 JWT(액세스 토큰)를 설정, 로그인 사용자를 인증된 상태로 유지
