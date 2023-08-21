@@ -4,12 +4,37 @@
 Navigation Bar / Main Banner 
 + "Get started" 버튼 혹은 "Login" 버튼을 클릭 시, '/login' 경로로 이동
 + 
-+ 로그인 후 /home 페이지로 리다이렉트, 사용자를 메인 페이지로 이동
++
 
 💻 code
 
 <details>
 <summary>routes/+page.svelte</summary>
+
+'''html
+<nav id="header" class="w-full z-30 top-0 text-white fixed bg-white shadow-sm">
+		<div
+			class="w-full container mx-auto flex flex-wrap items-center justify-between mt-0 px-2 py-2 lg:py-3"
+		>
+			<div class="pl-4 flex items-center text-black">
+				<FooterBrand href="#" src="/xsearchlogo.png" alt="Xsearch Logo" />
+				<a class="no-underline hover:no-underline font-bold text-2xl lg:text-3xl" href="/">
+					<path d="M13 8V0L8.11 5.87 3 12h4v8L17 8h-4z" />
+					Xsearch
+				</a>
+			</div>
+			<div class="hidden w-full md:block md:w-auto" id="navbar-default">
+				<div class="flex md:order-2">
+					<button
+						type="button"
+						class="text-white bg-black hover:bg-white hover:text-black focus:ring-4 focus:outline-none focus:ring-blue-300 font-large font-bold rounded-lg text-sm px-4 py-2 text-center mr-2 md:mr-5"
+						><a href="/login">Login</a></button
+					>
+				</div>
+			</div>
+		</div>
+	</nav>
+	'''
 
 </details> 
 
@@ -17,6 +42,7 @@ Navigation Bar / Main Banner
 
 <details>
 <summary>Landingpage</summary>
+![image](https://github.com/parkjungwoong34/old/assets/122510627/57c17941-b255-40a1-be7b-b21b95cac16f)
 
 </details> 
 
@@ -30,33 +56,8 @@ Navigation Bar / Main Banner
 <details>
 <summary>routes/login/+page.svelte</summary>
 
-'''javascript
-<Card class="px-6 mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
-		<form use:enhance class="space-y-5" action="?/login" method="POST">
-			<div>
-				<Label for="id" class="mb-2.5 text-sky-600 font-semibold">Your id</Label>
-				<Input id="id" name="id" type="text" placeholder="Your id here" size="md" />
-			</div>
-			<div class="mt-7">
-				<button
-					type="submit"
-					class="flex w-full justify-center rounded-md px-3 py-1.5 text-sm font-semibold bg-gradient-to-r to-emerald-600 from-sky-400 leading-6 text-white shadow-sm hover:text-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
-					>Sign in</button
-				>
-			</div>
-			{#if form?.incorrect}<p class="error text-red-500">{form.message}</p>{/if}
-		</form>
-
-		<div class="mt-5 text-center text-sm">
-			<a href="#" class="font-semibold text-sky-600 hover:text-sky-200">Forgot password?</a>
-		</div>
-		<p class="mt-5 text-center text-sm text-gray-500">
-			Not a member?
-			<a href="/register" class="font-semibold leading-6 text-sky-600 hover:text-sky-200"
-				>Sign up in 1 minute!</a
-			>
-		</p>
-	</Card>
+'''ja
+	
 '''
 </details> 
 
@@ -119,6 +120,4 @@ export const actions: Actions = {
 
 
 </details>
-
-
 
