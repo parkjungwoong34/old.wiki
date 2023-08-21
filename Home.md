@@ -28,9 +28,36 @@ Navigation Bar / Main Banner
 
 💻 code
 <details>
-<summary>routes/+page.svelte</summary>
-![image](https://github.com/parkjungwoong34/old/assets/122510627/017d53d7-1a59-4337-8290-53a7f39d0c45)
+<summary>routes/login/+page.svelte</summary>
 
+'''html
+<Card class="px-6 mt-10 sm:mx-auto sm:w-full sm:max-w-sm">
+		<form use:enhance class="space-y-5" action="?/login" method="POST">
+			<div>
+				<Label for="id" class="mb-2.5 text-sky-600 font-semibold">Your id</Label>
+				<Input id="id" name="id" type="text" placeholder="Your id here" size="md" />
+			</div>
+			<div class="mt-7">
+				<button
+					type="submit"
+					class="flex w-full justify-center rounded-md px-3 py-1.5 text-sm font-semibold bg-gradient-to-r to-emerald-600 from-sky-400 leading-6 text-white shadow-sm hover:text-sky-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+					>Sign in</button
+				>
+			</div>
+			{#if form?.incorrect}<p class="error text-red-500">{form.message}</p>{/if}
+		</form>
+
+		<div class="mt-5 text-center text-sm">
+			<a href="#" class="font-semibold text-sky-600 hover:text-sky-200">Forgot password?</a>
+		</div>
+		<p class="mt-5 text-center text-sm text-gray-500">
+			Not a member?
+			<a href="/register" class="font-semibold leading-6 text-sky-600 hover:text-sky-200"
+				>Sign up in 1 minute!</a
+			>
+		</p>
+	</Card>
+'''
 </details> 
 
 <details>
@@ -90,31 +117,7 @@ export const actions: Actions = {
 <details>
 <summary>routes/search/+page.server.ts</summary>
 
-```javascript
-export const actions: Actions = {
-	search: async ({ request, locals }) => {
-	  console.log('actions post called');
-	  
-	  const formData = await request.formData();
-	  const file = formData.get('file') as Blob;
-	  console.log('get formdata');
 
-      const imageUrls = await post('image/covers', formData, locals.session).catch(
-		(error: any) => {
-		  logger.error("search catch error:", error);
-		  return fail(error.statusCode, { error: error.toString() });
-		}
-	  );
-	  console.log("imageUrls:", imageUrls);
-	  if (imageUrls.error) {
-		logger.error(`search error:`, imageUrls.message);
-		return fail(400, { error: imageUrls.message });
-	  }
-	return { urls : imageUrls }
-  }
-}
-
-```
 </details>
 
 
