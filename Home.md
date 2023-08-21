@@ -31,7 +31,7 @@ Navigation Bar / Main Banner
 
 #### 💻 code
 <details>
-<summary> routes/login/+page.server.ts </summary>    
+<summary> routes/(auth)/login/+page.server.ts </summary>    
 
 ```javascript
 import { type Actions, fail, redirect } from '@sveltejs/kit';
