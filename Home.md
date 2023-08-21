@@ -74,6 +74,11 @@ export const actions: Actions = {
 ```
 </details>
 
+<details>
+<summary>image</summary>
+<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/(auth)/login/%2Bpage.svelte>
+
+</details>
 
 #### 📷 View
 <details>
