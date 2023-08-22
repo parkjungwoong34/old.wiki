@@ -4,14 +4,14 @@
 + 개발에 사용된 기술들을 설명, 공식 웹사이트로의 링크를 통해 추가 정보 확인 가능
 + **📑 code**
 
-<details>
-<summary>routes/+page.svelte</summary>
-<div>
+	<details>
+	<summary>routes/+page.svelte</summary>
+	<div>
 
-<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/%2Bpage.svelte>
+	<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/%2Bpage.svelte>
 
-</div>
-</details> 
+	</div>
+	</details> 
 
 ![image](https://github.com/korone00/xsearch/assets/122510627/5e178425-7a74-4b29-8536-718813d5245f)
 
@@ -24,53 +24,53 @@
 
 + **📑 code**
 
-<details>
-<summary> routes/(auth)/login/+page.server.ts </summary>    
+	<details>
+	<summary> routes/(auth)/login/+page.server.ts </summary>    
 
-```javascript
-const logger = new Logger({ name: 'login' });
+	```javascript
+	const logger = new Logger({ name: 'login' });
 
-export const load = async ({}) => {
-	logger.debug(`load START`);
-	logger.debug(`load END`);
-};
+	export const load = async ({}) => {
+		logger.debug(`load START`);
+		logger.debug(`load END`);
+	};
 
-export const actions: Actions = {
-	login: async ({ request, locals, cookies }) => {
-		const data = await request.formData();
-		logger.debug(`actions login START`);
-		const body = await api.post(
-			'auth/login',
-			{
-				id: data.get('id'),
-				password: data.get('password')
-			},
-			''
-		);
-		logger.debug(body);
-		if (body.status == 403) {
-			const message = body.response.message;
-			logger.debug(message);
-			return fail(body.status, { message, incorrect: true });
+	export const actions: Actions = {
+		login: async ({ request, locals, cookies }) => {
+			const data = await request.formData();
+			logger.debug(`actions login START`);
+			const body = await api.post(
+				'auth/login',
+				{
+					id: data.get('id'),
+					password: data.get('password')
+				},
+				''
+			);
+			logger.debug(body);
+			if (body.status == 403) {
+				const message = body.response.message;
+				logger.debug(message);
+				return fail(body.status, { message, incorrect: true });
+			}
+
+			await locals.session.set({
+				jwt: body.accessToken
+			});
+
+			throw redirect(302, '/home'); // main으로 redirect
 		}
+	}satisfies Actions;
 
-		await locals.session.set({
-			jwt: body.accessToken
-		});
+	```
+	</details>
 
-		throw redirect(302, '/home'); // main으로 redirect
-	}
-}satisfies Actions;
+	<details>
+	<summary>routes/(auth)/login/+page.svelte</summary>
 
-```
-</details>
+	<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/(auth)/login/%2Bpage.svelte>
 
-<details>
-<summary>routes/(auth)/login/+page.svelte</summary>
-
-<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/(auth)/login/%2Bpage.svelte>
-
-</details>
+	</details>
 
 
 ![login](https://github.com/korone00/xsearch/assets/132381239/2b37742e-1053-464a-8e8a-f3b1eff7ecf2)
@@ -113,12 +113,12 @@ export const actions: Actions = {
 
 	</details>
 
-<details>
-<summary>routes/(app)/search/+page.svelte</summary>
+	<details>
+	<summary>routes/(app)/search/+page.svelte</summary>
 
-<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/(app)/search/%2Bpage.svelte>
+	<https://github.com/korone00/xsearch/blob/main/frontend/src/routes/(app)/search/%2Bpage.svelte>
 
-</details>
+	</details>
 
 ![image](https://github.com/korone00/xsearch/assets/122510627/cd5f1e14-7c4f-4bc7-9556-0cd63fa7c20a)
 
